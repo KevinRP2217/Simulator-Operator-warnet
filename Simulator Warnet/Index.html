@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulator Warnet Gaming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎮 Simulator Warnet Gaming</h1>
+
+    <label>Nama Pelanggan</label>
+    <input type="text" id="nama" placeholder="Masukkan nama pelanggan">
+
+    <label>Pilih Paket PC</label>
+    <select id="paket">
+        <option value="5000">Reguler - Rp5.000/Jam</option>
+        <option value="8000">Gaming - Rp8.000/Jam</option>
+        <option value="12000">VIP - Rp12.000/Jam</option>
+    </select>
+
+    <label>Durasi Bermain (Jam)</label>
+    <input type="number" id="jam" min="1" placeholder="Masukkan jumlah jam">
+
+    <h3>Tambahan</h3>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="mie">
+        <label for="mie">🍜 Mie Instan (Rp7.000)</label>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="esteh">
+        <label for="esteh">🥤 Es Teh (Rp3.000)</label>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="kopi">
+        <label for="kopi">☕ Kopi (Rp5.000)</label>
+    </div>
+
+    <button onclick="hitung()">💰 Hitung Total</button>
+
+    <button onclick="cetakPDF()">🖨️ Download Struk PDF</button>
+
+    <div id="hasil"></div>
+
+    <div class="riwayat-header">
+        <h2>📋 Riwayat Transaksi</h2>
+
+        <button onclick="hapusRiwayat()">
+            🗑️ Hapus Riwayat
+        </button>
+    </div>
+
+    <div id="riwayat"></div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
